@@ -1,32 +1,8 @@
-Welcome to the tec-Ferrite-Core-Memory wiki!
+# References
+- https://jeffmcbride.net/core-memory/single-bit/
+- https://sites.google.com/site/wayneholder/one-bit-ferrite-core-memory
+- https://forum.allaboutcircuits.com/threads/core-memory-magnetic-memory.112565/
+- https://hackaday.com/2015/08/31/core-memory-for-the-hard-core/
 
-## Abstract
 
-## Introduction 
-
-## Literature Review
-
-## Observe and Question 
-
-## Theory - testable
-
-## Prediction
-
-## Method 
-
-## Test
-
-## Report, figures, tables
-
-## Results
-
-## Discuss objectively, scientific significance 
-
-## Conclusion 
-
-## Acknowledgements
-
-## References
-
-## Iterate, new hypotheses or predictions
 
